@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex,nofollow"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sanguchería Tío Cucho · San Joaquín</title>
+<meta name="claude:search" content="Web de muestra de un restaurante: portada con foto del local, platos destacados, carta, galería, horario y cómo llegar. Diseño de una sola página con botón de contacto. Propuesta de sitio para un local gastronómico.">
+<meta name="description" content="Churrascos, as, completos y hamburguesas para la once y la noche. De lunes a sábado desde las 17:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Sanguchería de barrio desde 1993, cercana y con humor */
+:root{--bg:#ffffff;--ink:#15172B;--soft:#555a6e;--brand:#D7261E;--on-brand:#fff;--accent:#D7261E;--dark:#15172B;--on-dark:#fff;--line:#e5e6ec;--h:'Archivo Black',sans-serif;--b:'Archivo',sans-serif;--r:14px}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 var(--b);overflow-x:clip}
+img{display:block;max-width:100%}
+a{color:inherit}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(5vw,18px)}
+.wd{background:#000;color:#fff;font:13.5px/1.3 system-ui,sans-serif}
+.wd .wrap{display:flex;align-items:center;gap:12px;padding-block:9px;flex-wrap:wrap}
+.wd img{height:24px;width:auto}
+.wd em{font-style:normal;color:#ff4d4d;margin-left:auto;font-weight:600}
+header.top{position:sticky;top:0;z-index:20;background:var(--hdr,var(--bg));color:var(--hdr-ink,var(--ink));border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:20px;min-height:70px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo{height:50px;width:50px;object-fit:cover;border-radius:var(--logo-r,50%)}
+.wordmark{font:var(--wm-w,700) var(--wm-s,22px)/1 var(--h);color:var(--wm-c,var(--brand))}
+nav.menu{display:flex;gap:22px;margin-left:auto;font-weight:600;font-size:15px}
+nav.menu a{text-decoration:none;opacity:.8} nav.menu a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:0 22px;border-radius:var(--btn-r,999px);background:var(--brand);color:var(--on-brand);text-decoration:none;font:700 15.5px/1 var(--b);border:0}
+.btn svg{width:19px;height:19px}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.hero{position:relative;display:grid;overflow:hidden}
+.hero.full{min-height:min(84vh,720px);color:#fff;background:var(--dark)}
+.hero.full .hero-ph{position:absolute;inset:0;margin:0}
+.hero.full .hero-ph img{width:100%;height:100%;object-fit:cover}
+.hero.full:after{content:"";position:absolute;inset:0;background:var(--shade,linear-gradient(180deg,rgba(0,0,0,.15) 30%,rgba(0,0,0,.72)))}
+.hero.full .wrap{position:relative;z-index:2;align-self:end;width:100%;padding-block:clamp(40px,8vw,90px)}
+.hero.split{grid-template-columns:1fr 1fr;align-items:center;gap:clamp(24px,4vw,56px);padding:clamp(28px,5vw,64px) max(5vw,18px);background:var(--hero-bg,var(--bg));color:var(--hero-ink,var(--ink))}
+.hero.split .hero-ph{margin:0;border-radius:var(--r);overflow:hidden;aspect-ratio:var(--hero-ratio,4/3);order:2}
+.hero.split .hero-ph img{width:100%;height:100%;object-fit:cover}
+.hero.split .wrap{padding:0;max-width:none;margin:0}
+.hero figcaption{display:none}
+.kicker{display:block;font-weight:700;margin-bottom:12px;color:var(--kicker,var(--accent))}
+.hero h1{font:var(--h1-w,700) clamp(42px,7.4vw,var(--h1-max,78px))/1 var(--h);margin:0 0 18px;max-width:15ch;text-wrap:balance;letter-spacing:var(--h1-ls,-.01em);text-transform:var(--h1-case,none)}
+.hero .lead{font-size:clamp(17px,2vw,20px);max-width:50ch;margin:0 0 26px}
+.ctas{display:flex;gap:12px;flex-wrap:wrap}
+.facts{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font-size:15px;opacity:.9}
+section{padding:clamp(56px,8vw,104px) 0}
+h2{font:var(--h2-w,700) clamp(32px,4.4vw,50px)/1.05 var(--h);margin:0 0 18px;text-wrap:balance;color:var(--h2-c,var(--brand));text-transform:var(--h1-case,none)}
+.story .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,70px);align-items:center}
+.story p{max-width:60ch}
+.story .ph{aspect-ratio:4/5;border-radius:var(--r);overflow:hidden;margin:0}
+.story .ph img,.dish .ph img,.gal .ph img{width:100%;height:100%;object-fit:cover}
+.story figcaption,.dish figcaption{display:none}
+.platos{background:var(--platos-bg,transparent)}
+.dishes{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px;margin-top:28px}
+.dish .ph{margin:0 0 12px;aspect-ratio:1/1;border-radius:var(--r);overflow:hidden;background:var(--dark)}
+.dish h3{margin:0 0 4px;font:700 19px/1.25 var(--h)}
+.dish p{margin:0;font-size:14.5px;color:var(--soft)}
+.dish b{display:block;margin-top:6px;color:var(--price,var(--brand));font-size:18px}
+.carta{background:var(--dark);color:var(--on-dark)}
+.carta h2{color:var(--carta-h,var(--accent))}
+.carta .sub{max-width:60ch;opacity:.85;margin:-4px 0 0}
+.mgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 60px;margin-top:30px}
+.mcat h3{font:700 21px/1.2 var(--h);margin:0 0 8px;padding-bottom:10px;border-bottom:1px solid color-mix(in srgb,var(--on-dark) 25%,transparent);color:var(--carta-h,var(--accent))}
+.mcat ul{list-style:none;margin:0 0 26px;padding:0}
+.mcat li{padding:9px 0}
+.mi{display:flex;align-items:baseline;gap:10px}
+.mn{font-weight:600}
+.dots{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--on-dark) 30%,transparent);transform:translateY(-4px)}
+.mp{font-weight:700;white-space:nowrap;color:var(--carta-h,var(--accent))}
+.mcat p{margin:2px 0 0;font-size:14px;opacity:.72;max-width:52ch}
+.note{font-size:13.5px;opacity:.75;margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:220px;gap:12px;margin-top:26px}
+.gal .ph{position:relative;margin:0;overflow:hidden;border-radius:var(--r);background:var(--dark)}
+.gal .ph:first-child{grid-column:span 2;grid-row:span 2}
+.gal.n3 .ph:first-child{grid-row:span 1;grid-column:span 1}.gal.n3{grid-template-columns:2fr 1fr 1fr;grid-auto-rows:300px}
+.gal figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 12px 10px;background:linear-gradient(transparent,rgba(0,0,0,.62));color:#fff;font-size:13.5px;font-weight:600}
+.visit .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px)}
+.visit h2{font-size:clamp(28px,3.4vw,38px)}
+.visit .col{padding-top:20px;border-top:3px solid var(--brand)}
+table{width:100%;border-collapse:collapse}
+td{padding:10px 0;border-bottom:1px solid var(--line)}
+td:last-child{text-align:right;font-weight:600}
+.contact{list-style:none;margin:0 0 22px;padding:0}
+.contact li{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.contact span{color:var(--soft)}
+.band{background:var(--band-bg,var(--brand));color:var(--band-ink,var(--on-brand));text-align:center}
+.band h2{color:inherit}
+.band p{max-width:56ch;margin:0 auto 24px}
+.band .btn{background:var(--band-ink,var(--on-brand));color:var(--band-bg,var(--brand))}
+footer{background:var(--foot-bg,var(--dark));color:var(--foot-ink,var(--on-dark));padding:36px 0 28px;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;align-items:center}
+footer .by{display:flex;align-items:center;gap:10px;opacity:.85}
+footer .by img{height:20px;width:auto}
+.wa-float{position:fixed;right:18px;bottom:18px;z-index:40;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 28px rgba(0,0,0,.3)}
+.wa-float svg{width:30px;height:30px}
+@media(max-width:900px){nav.menu{display:none}.hero.split,.story .wrap,.visit .wrap{grid-template-columns:1fr}.hero.split .hero-ph{order:0}.mgrid{grid-template-columns:1fr}}
+@media(max-width:600px){.gal{grid-template-columns:1fr 1fr;grid-auto-rows:160px}.gal.n3{grid-template-columns:1fr 1fr}.gal .ph:first-child{grid-column:span 2;grid-row:span 1}header.top .btn{display:none}.wd em{margin-left:0}.story .ph{aspect-ratio:4/3}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.s-tiocucho .hero h1{--h1-w:400;font-size:clamp(38px,6vw,68px)}.s-tiocucho h2{--h2-w:400}.s-tiocucho .wordmark{--wm-w:400;--wm-c:#15172B}
+.s-tiocucho .logo{border:1px solid #e5e6ec}
+.ticket{display:grid;grid-template-columns:1fr auto;gap:2px 24px;align-items:center;max-width:620px;margin:-6px auto 0;padding:22px 36px;background:#D7261E;color:#fff;text-decoration:none;
+-webkit-mask:radial-gradient(circle 14px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat;
+mask:radial-gradient(circle 14px at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle 14px at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+.ticket b{font:400 24px/1.1 var(--h)}.ticket span{grid-row:2;font-size:15px;opacity:.9}.ticket em{grid-row:1/3;grid-column:2;font:400 30px/1 var(--h);font-style:normal;padding-left:24px;border-left:2px dashed rgba(255,255,255,.6)}
+@media(max-width:600px){.ticket{padding:18px 26px}.ticket em{font-size:22px;padding-left:14px}}
+</style><style id="wd-mobile-fix">@media(max-width:600px){.mi .mn,.mi-top .mi-name{min-width:0;flex:0 1 auto;overflow-wrap:break-word}.mi .dots{min-width:6px}.mp,.mi-price{white-space:normal;text-align:right;flex:0 0 auto;max-width:48%}.ticket{grid-template-columns:minmax(0,1fr) auto}.ticket b{overflow-wrap:break-word;font-size:21px}}</style><style id="wd-wa-fix">@media(max-width:600px){.wa-float{transition:opacity .25s,transform .25s}.wa-float.wd-hide{opacity:0;transform:scale(.6);pointer-events:none}}</style><script>addEventListener("DOMContentLoaded",function(){var f=document.querySelector(".wa-float");if(!f)return;function u(){f.classList.toggle("wd-hide",scrollY<innerHeight*0.6)}u();addEventListener("scroll",u,{passive:true})});</script></head><body class="s-tiocucho">
+<div class="wd"><div class="wrap"><img src="img/whitedog.png" alt="White Dog Studio"><span>Propuesta de web para <b>Sanguchería Tío Cucho</b>, diseñada por White Dog Studio</span><em>Muestra · propuesta de diseño</em></div></div>
+<header class="top"><div class="wrap"><a class="brand" href="#inicio"><img class="logo" src="img/logo-ig.jpg" alt="Logo de Sanguchería Tío Cucho"><span class="wordmark">Tío Cucho</span></a><nav class="menu"><a href="#platos">Platos</a><a href="#carta">Carta</a><a href="#visita">Visítanos</a></nav><a class="btn" href="https://wa.me/56945241630"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Pedir por WhatsApp</a></div></header>
+<main>
+<div class="hero split" id="inicio"><figure class="ph hero-ph"><img src="img/gm1.jpg" alt="Churrascos de Tío Cucho" style="object-position:center"><figcaption>Churrascos de Tío Cucho</figcaption></figure><div class="wrap"><h1>Sándwiches de San Joaquín desde 1993</h1><p class="lead">Churrascos, as, completos y hamburguesas para la once y la noche. De lunes a sábado desde las 17:00.</p><div class="ctas"><a class="btn" href="https://wa.me/56945241630"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Pedir por WhatsApp</a><a class="btn ghost" href="#carta">Ver la carta</a></div><ul class="facts"><li>Pje. Benozzo Gozzoli 5543, San Joaquín</li><li>4,6 en Google · 1.190+ reseñas</li></ul></div></div>
+<div class="wrap"><a class="ticket" href="#carta"><b>Mansonique para 4</b><span>El sándwich para compartir de la casa</span><em>$28.000</em></a></div>
+<section class="story" id="historia"><div class="wrap"><div><h2>Treinta años armando sándwiches</h2><p>Tío Cucho abrió en 1993 en un pasaje de San Joaquín y sigue ahí, con la misma plancha encendida desde las cinco de la tarde.</p><p>Carne a la plancha y agregados en serio: italiano, luco, chacarero o brasileño. Para llevar, para la mesa o para compartir de a cuatro.</p></div><figure class="ph "><img src="img/gm0.jpg" alt="La sanguchería en San Joaquín" style="object-position:center" loading="lazy"><figcaption>La sanguchería en San Joaquín</figcaption></figure></div></section>
+<section class="platos" id="platos"><div class="wrap"><h2>Los que más piden</h2><div class="dishes"><article class="dish"><figure class="ph "><img src="img/gm1.jpg" alt="Churrasco napolitano" style="object-position:center" loading="lazy"><figcaption>Churrasco napolitano</figcaption></figure><h3>Churrasco napolitano</h3><p>Tomate, queso derretido y aceituna.</p><b>$8.200</b></article><article class="dish"><figure class="ph "><img src="img/gm2.jpg" alt="As chacarero" style="object-position:center" loading="lazy"><figcaption>As chacarero</figcaption></figure><h3>As chacarero</h3><p>Porotos verdes, tomate y ají.</p><b>$6.500</b></article><article class="dish"><figure class="ph "><img src="img/gm3.jpg" alt="Churrasco" style="object-position:center" loading="lazy"><figcaption>Churrasco</figcaption></figure><h3>Churrasco</h3><p>Carne a la plancha y agregados a elección.</p></article><article class="dish"><figure class="ph "><img src="img/gm7.jpg" alt="Hamburguesa cheddar" style="object-position:center" loading="lazy"><figcaption>Hamburguesa cheddar</figcaption></figure><h3>Hamburguesa cheddar</h3><p>Doble cheddar fundido.</p><b>$8.500</b></article></div></div></section>
+<section class="carta" id="carta"><div class="wrap"><h2>La carta</h2><div class="mgrid"><div class="mcat"><h3>As (normal / gigante)</h3><ul><li><div class="mi"><span class="mn">Italiano</span><span class="dots"></span><span class="mp">$6.500 / $7.500</span></div></li><li><div class="mi"><span class="mn">Completo</span><span class="dots"></span><span class="mp">$6.300 / $7.300</span></div></li><li><div class="mi"><span class="mn">Luco</span><span class="dots"></span><span class="mp">$6.500 / $7.500</span></div></li><li><div class="mi"><span class="mn">Chacarero</span><span class="dots"></span><span class="mp">$6.500 / $7.500</span></div></li><li><div class="mi"><span class="mn">Brasileño</span><span class="dots"></span><span class="mp">$6.800 / $8.000</span></div></li></ul></div><div class="mcat"><h3>Churrascos</h3><ul><li><div class="mi"><span class="mn">Italiano</span><span class="dots"></span><span class="mp">$8.000</span></div></li><li><div class="mi"><span class="mn">Luco</span><span class="dots"></span><span class="mp">$8.000</span></div></li><li><div class="mi"><span class="mn">Chacarero</span><span class="dots"></span><span class="mp">$8.200</span></div></li><li><div class="mi"><span class="mn">Napolitano</span><span class="dots"></span><span class="mp">$8.200</span></div></li><li><div class="mi"><span class="mn">Brasileiro</span><span class="dots"></span><span class="mp">$8.200</span></div></li></ul></div><div class="mcat"><h3>Hamburguesas</h3><ul><li><div class="mi"><span class="mn">Cheddar</span><span class="dots"></span><span class="mp">$8.500</span></div></li><li><div class="mi"><span class="mn">Italiana</span><span class="dots"></span><span class="mp">$9.000</span></div></li><li><div class="mi"><span class="mn">Chacarera</span><span class="dots"></span><span class="mp">$9.000</span></div></li><li><div class="mi"><span class="mn">Brasileña</span><span class="dots"></span><span class="mp">$9.000</span></div></li><li><div class="mi"><span class="mn">Clásica</span><span class="dots"></span><span class="mp">$11.000</span></div></li></ul></div><div class="mcat"><h3>Vienesas y papas</h3><ul><li><div class="mi"><span class="mn">Vienesa italiana (normal / gigante)</span><span class="dots"></span><span class="mp">$3.900 / $5.200</span></div></li><li><div class="mi"><span class="mn">Vienesa completa (normal / gigante)</span><span class="dots"></span><span class="mp">$3.700 / $5.000</span></div></li><li><div class="mi"><span class="mn">Papas fritas individual</span><span class="dots"></span><span class="mp">$4.900</span></div></li><li><div class="mi"><span class="mn">Papas fritas grande</span><span class="dots"></span><span class="mp">$8.000</span></div></li><li><div class="mi"><span class="mn">Mansonique para 4</span><span class="dots"></span><span class="mp">$28.000</span></div></li></ul></div></div><p class="note">Precios publicados en su tienda de Uber Eats (diciembre 2026); en el local pueden variar.</p></div></section>
+<section class="gal-s" id="local"><div class="wrap"><h2>El local</h2><div class="gal n3"><figure class="ph "><img src="img/gm0.jpg" alt="El local" style="object-position:center" loading="lazy"><figcaption>El local</figcaption></figure><figure class="ph "><img src="img/gm4.jpg" alt="Para llevar" style="object-position:center" loading="lazy"><figcaption>Para llevar</figcaption></figure><figure class="ph "><img src="img/gm7.jpg" alt="Hamburguesa" style="object-position:center" loading="lazy"><figcaption>Hamburguesa</figcaption></figure></div></div></section>
+<section class="visit" id="visita"><div class="wrap"><div class="col"><h2>Horario</h2><table><tr><td>Lunes</td><td>17:00 – 1:00</td></tr><tr><td>Martes</td><td>17:00 – 1:00</td></tr><tr><td>Miércoles</td><td>17:00 – 1:00</td></tr><tr><td>Jueves</td><td>17:00 – 1:00</td></tr><tr><td>Viernes</td><td>17:00 – 2:00</td></tr><tr><td>Sábado</td><td>17:00 – 2:00</td></tr><tr><td>Domingo</td><td>Cerrado</td></tr></table></div><div class="col"><h2>Cómo llegar</h2><ul class="contact"><li><span>Dirección</span><b>Pje. Benozzo Gozzoli 5543, San Joaquín</b></li><li><span>WhatsApp</span><b>+56 9 4524 1630</b></li><li><span>Instagram</span><b>@sangucheriatiocucho</b></li></ul><div class="ctas"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Sangucheria+Tio+Cucho+Benozzo+Gozzoli+5543+San+Joaquin">Abrir en Google Maps</a><a class="btn ghost" href="https://wa.me/56945241630">Pedir por WhatsApp</a></div></div></div></section>
+<section class="band"><div class="wrap"><h2>¿Once en camino?</h2><p>Deja tu pedido por WhatsApp y pasa a buscarlo caliente.</p><a class="btn" href="https://wa.me/56945241630"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>Pedir por WhatsApp</a></div></section>
+</main>
+<footer><div class="wrap"><div><b style="font-family:var(--h);font-size:18px">Sanguchería Tío Cucho</b><br>Pje. Benozzo Gozzoli 5543, San Joaquín · Desde 1993</div><div class="by"><span>Web de muestra creada por</span><img src="img/whitedog.png" alt="White Dog Studio"></div></div></footer>
+<a class="wa-float" href="https://wa.me/56945241630" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6-.3.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.6 2.1 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg></a>
+
+</body></html>
